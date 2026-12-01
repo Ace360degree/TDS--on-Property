@@ -1,24 +1,39 @@
-# Welcome to your Lovable project
+# TDS on Property
 
-TODO: Document your project here
+A dedicated website for providing information and assistance related to TDS (Tax Deducted at Source) on property transactions.
 
-## Gmail SMTP Setup (TDS Form Emails)
+The website helps visitors understand relevant services and submit enquiries for professional assistance.
 
-1. Create a `.env` file in project root using `.env.example`.
-2. Set `SMTP_USER` to your Gmail address.
-3. Set `SMTP_PASS` to your 16-character Gmail App Password.
-4. `ADMIN_EMAIL` is optional. If not set, admin lead emails go to `SMTP_USER`.
+## Key Features
 
-The app now sends:
-- Admin email with submitted user details.
-- Thank-you confirmation email to the user.
+- TDS on property information
+- Service and informational landing pages
+- Responsive website interface
+- Enquiry submission functionality
+- Email notifications for submitted enquiries
 
-### Run locally
+## Technology Stack
 
-```bash
-npm run dev:full
+- React
+- TypeScript
+- Vite
+- JavaScript API endpoint for enquiry handling
+
+## Project Structure
+
+```text
+tds-on-property/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── ...
+│
+├── api/
+│   └── tds-enquiry.js
+│
+└── ...
 ```
 
-This starts:
-- Frontend on `http://localhost:8080`
-- Mail API on `http://127.0.0.1:8787`
+## Purpose
+
+This repository contains the standalone frontend and enquiry functionality for the TDS on Property website.
